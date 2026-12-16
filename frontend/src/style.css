@@ -109,6 +109,8 @@ header::after {
   font-size: 19px;
 }
 .wordmark {
+  grid-column: 2;
+  justify-self: center;
   font-family: "Pinyon Script", cursive;
   font-size: 112px;
   font-weight: 400;

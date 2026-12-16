@@ -131,27 +131,16 @@ function App() {
   return (
     <div className="shell">
       <header>
-        <span className="header-note">
-          Self identified 
-          <br />
-          crazy bag lady.
-        </span>
         <a className="wordmark" href="/" aria-label="Taste home">
           Taste
           <span className="wordmark-star" aria-hidden="true">
             ✳
           </span>
         </a>
-        <span className="edition">
-          THE PERSONAL
-          <br />
-          PREFERENCE PROJECT
-        </span>
       </header>
       <main>
         <div className="intro">
           <Flourish className="intro-flourish" />
-          <span className="eyebrow">AN EXERCISE IN FIRST IMPRESSIONS</span>
           <h1>
             Take a lick!
           </h1>
@@ -284,7 +273,7 @@ function App() {
           >
             ↶ Undo last rating <kbd>U</kbd>
           </button>
-          <span>{busy ? "SAVING / LOADING…" : "ALL IN GOOD TASTE"}</span>
+          <span>{busy ? "SAVING / LOADING…" : "ALL IN GOOD FUN"}</span>
         </div>
         <div className="feedback" aria-live="polite">
           {error ? (
@@ -312,7 +301,6 @@ function App() {
       </main>
       <footer>
         <Flourish className="footer-flourish" />
-        <span>A DYNAMIC PORTRAIT OF YOU</span>
         <span className="footer-signature">With taste, always.</span>
       </footer>
     </div>
